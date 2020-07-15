@@ -7,4 +7,6 @@
 
 # Öffnungsregulierung
 
+# Kurbel
+
 # Befestigungsschraube
