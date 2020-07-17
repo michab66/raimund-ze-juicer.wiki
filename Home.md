@@ -1,3 +1,3 @@
-Welcome to the raimund-the-juicer wiki!
+Welcome to the raimund-ze-juicer wiki!
 
 Alexanderwerk 374
